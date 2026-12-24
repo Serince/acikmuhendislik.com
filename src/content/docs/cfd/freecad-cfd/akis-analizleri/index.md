@@ -40,3 +40,6 @@ Bu derste, FreeCAD CfdOF çalışma tezgâhı kullanılarak yüzen yapıların d
 
 ### 10. [MoorDyn ile Mooring Analizi](./moorydyn-ile-mooring-analizi/)
 Bu derste, FreeCAD CfdOF ortamı kullanılarak MoorDyn kütüphanesi entegrasyonu ile açık deniz ve yüzer yapıların bağlama (mooring) hattı analizlerinin gerçekleşt
+
+### 11. [Combustion Chamber with reactingFoam](./reactingfoam-ile-yanma-odasi/)
+FreeCAD CfdOF ve reactingFoam ile karşı akışlı metan alevi simülasyonu; case dosyaları GitHub deposunda.

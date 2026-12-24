@@ -81,7 +81,7 @@
     "yazilim": "FreeCAD + OpenFOAM",
     "aciklama": "Boru içi akış, dış akış, çift fazlı akış, y+ ve mesh iyileştirme.",
     "href": "/cfd/freecad-cfd/temel-giris/freecad-cfdof-kurulumu/",
-    "ders": 18,
+    "ders": 19,
     "seviye": "Başlangıç",
     "img": "/kurslar/freecad-cfd.jpg",
     "grup": "CFD",
